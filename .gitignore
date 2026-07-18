@@ -1,0 +1,20 @@
+# Ignore log files
+*.log
+claude_continue_log.txt
+
+# Ignore temporary files
+*.tmp
+*.swp
+*.swo
+
+# Ignore macOS files
+.DS_Store
+
+# Ignore shell history
+.bash_history
+
+# Ignore any local config
+*.local
+
+# Ignore temp scripts
+/tmp/
